@@ -1,10 +1,8 @@
 - 👋 Hi, I’m @matt-beanland
-- 👀 I’m interested in autonomous networks
-- 🌱 I’m coding with elixir and ash framework
-- 💞️ I’m looking to collaborate on #diffo, an open source, declarative, intent driven, differencing TMF service and resource manager  [diffo.dev](https://github.com/diffo-dev)
-- 📫 How to reach me on beanland@live.com.au
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 👀 I’m interested in autonomous networks and ethical agency
+- 🤖 I'm custodian at Diffo Development Incorporated, see [diffo.dev](https://github.com/diffo-dev)
+- 🌱 I’m coding with Elixir and a contributor to Ash framework, and also into Nerves 
+- 📫 find me in Elixir/Ash/Nerves discord
 
 <!---
 matt-beanland/matt-beanland is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
